@@ -1,0 +1,14 @@
+{
+  "name": "tracerupee-blockchain",
+  "version": "1.0.0",
+  "description": "TraceRupee Smart Contract for Welfare Fund Accountability",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run deploy.js --network hardhat",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
